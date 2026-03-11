@@ -1,7 +1,10 @@
 ## Need Statement :
 Symphony Bot
-### 3.1 Question and Answers
+
+### 3.1 Questions and Answers
+
 **Table 1: Questions and Answers**
+
 | Sl.No | Questions | Answers | Objective | Function | Constraint |
 |------|-----------|---------|-----------|----------|------------|
 | 1 | What is your budget? | Budget limit should be around Rs 8,000 – Rs 15,000 | - | - | yes |
@@ -25,3 +28,14 @@ Symphony Bot
 | 19 | Will it support pre-programmed songs or live input? | Supports pre-programmed songs and optional Bluetooth/MIDI input | - | yes | - |
 | 20 | What safety features are required? | Overcurrent protection, secure wiring, insulated circuits, and stable base | yes | - | - |
 
+### 3.2 BASIC SURVEY AND REQUIREMENTS
+
+**Table 2: Observation from a literature survey**
+
+| Sl.No | Observation from Surveys | Requirements |
+|------|--------------------------|--------------|
+| 1 | Weight of the Robot | The robot should be lightweight so it is easy to carry and transport |
+| 2 | Number of musical operations | The robot should be able to perform multiple musical actions like drum hits and xylophone strikes continuously |
+| 3 | Cost | The robot should be built with a reasonable budget using affordable components |
+| 4 | Instrument playing speed | The robot should play instruments in rhythm and maintain consistent timing |
+| 5 | Materials to be used | Materials used for the robot should be lightweight, durable, and safe |

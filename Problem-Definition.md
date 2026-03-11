@@ -39,3 +39,17 @@ Symphony Bot
 | 3 | Cost | The robot should be built with a reasonable budget using affordable components |
 | 4 | Instrument playing speed | The robot should play instruments in rhythm and maintain consistent timing |
 | 5 | Materials to be used | Materials used for the robot should be lightweight, durable, and safe |
+
+### 3.3 Identifying Client's Objectives
+
+Step 1: Prepare a list of design objectives
+
+**Table 3: Objectives identified**
+
+| Sl.No | Objective |
+|------|-----------|
+| 1 | Plays musical notes correctly |
+| 2 | Maintains rhythm and tempo |
+| 3 | Responds to user commands |
+| 4 | Produces consistent sound quality |
+| 5 | Portable and compact |

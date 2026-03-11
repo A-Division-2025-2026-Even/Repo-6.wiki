@@ -53,3 +53,43 @@ Step 1: Prepare a list of design objectives
 | 3 | Responds to user commands |
 | 4 | Produces consistent sound quality |
 | 5 | Portable and compact |
+
+Problem Definition Version 1.1
+
+Design a semi-automatic symphony bot capable of playing musical instruments such as drums and a xylophone in synchronization. The robot should produce clear musical notes, visually entertain the audience, and be portable and user-friendly so that it can be easily operated during demonstrations or performances.
+
+### 3.4 4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+
+**Table 4: Identified Constraints**
+
+| Sl.No | Constraint |
+|------|------------|
+| 1 | Total system cost should not exceed ₹10,000 |
+| 2 | Total weight of the robot should be less than 3 kg |
+| 3 | Power consumption should be below 50 W |
+| 4 | Maximum height of the robot should not exceed 1.5 ft |
+| 5 | Battery backup should be at least 2 hours |
+
+Problem Definition Version 1.2
+
+Design a semi-automatic symphony bot capable of playing musical instruments such as drums and a xylophone in synchronization. The robot should produce clear musical notes, visually entertain the audience, and be portable and user-friendly. The robot must not exceed a height of 1.5 feet, should be able to play at least two musical patterns per minute, and the total cost of the system should not exceed ₹10,000. The robot should be able to operate for at least 2 hours continuously using a battery or power supply.
+
+### 3.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+**Table 5: Identified Functions**
+
+| Sl.No | Function |
+|------|----------|
+| 1 | Detects musical beats or tempo from the input track |
+| 2 | Controls servo or motor movements to strike instruments |
+| 3 | Synchronizes drum and xylophone playing with the music track |
+| 4 | Processes user input through buttons or control interface |
+| 5 | Generates coordinated arm movements to play instruments in sequence |
+
+Problem Definition Version 1.3
+
+The Symphony Bot project aims to design and develop an automated robotic system capable of producing musical sounds by striking instruments in a controlled and rhythmic manner. The system integrates mechanical components, electronic circuits, and programming to play musical patterns while allowing users to control or program music through simple interfaces. The design must operate within constraints such as limited budget, component availability, power supply, compact size, durability, and safe operation while maintaining accurate rhythm and timing. To achieve this, the Symphony Bot performs functions such as generating sound by striking instruments using actuators, controlling rhythm through a microcontroller, accepting music input, providing a user interface for control, supporting components with a stable structure, and managing power efficiently for reliable performance. 
